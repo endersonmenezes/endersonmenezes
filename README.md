@@ -1,38 +1,15 @@
 ### Hi there 🐍
 
+**[Site pessoal e portfólio](https://enderson.dev/)** — projetos, comunidade, palestras e atividade pública.
+
+[![Site pessoal](https://img.shields.io/badge/enderson.dev-0D1117?style=for-the-badge&logo=astro&logoColor=white)](https://enderson.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=social&logo=linkedin)](https://www.linkedin.com/in/endersonmenezes/)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=social&logo=telegram)](https://t.me/endersondev)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=social&logo=instagram)](https://www.instagram.com/enderson.dev/)
+[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=social&logo=reddit)](https://www.reddit.com/user/endersonmenezes/)
+
 <p align="left">
-  <!-- Contator de Visitas -->
   <img src="https://komarev.com/ghpvc/?username=endersonmenezes" alt="Quantidade de Visitas" />
-
-  <!-- Twitter -->
-  <a src="https://twitter.com/iluendido">
-    <img src="https://img.shields.io/twitter/follow/iluendido?style=social" alt="Twitter de Enderson">
-  </a>
-
-  <!-- LinkedIn -->
-  <a src="https://www.linkedin.com/in/endersonmenezes/">
-    <img src="https://img.shields.io/twitter/url?label=LinkedIn&logo=linkedin&style=social&url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fendersonmenezes%2F">
-  </a>
-
-  <!-- Telegram -->
-  <a src="https://t.me/endersonmc">
-    <img src="https://img.shields.io/twitter/url?label=Telegram&logo=telegram&style=social&url=https%3A%2F%2Ft.me%2Fendersonmc">
-  </a>
-
-  <!-- Keybase -->
-  <a src="https://keybase.io/enderson">
-    <img src="https://img.shields.io/twitter/url?label=Keybase&logo=keybase&style=social&url=https%3A%2F%2Fkeybase.io%2Fenderson">
-  </a>
-
-  <!-- Instagram -->
-  <a src="https://www.instagram.com/enderson.dev/">
-    <img src="https://img.shields.io/twitter/url?label=Instagram&logo=instagram&style=social&url=https%3A%2F%2Fwww.instagram.com%2Filuendido%2F">
-  </a>
-
-  <!-- Reddit -->
-  <a src="https://www.reddit.com/user/endersonmenezes">
-    <img src="https://img.shields.io/twitter/url?label=Reddit&logo=reddit&style=social&url=https%3A%2F%2Fwww.reddit.com%2Fuser%2Fendersonmenezes">
-  </a>
 </p>
 
 I really love Python and Linux, support communities and play online games!
@@ -98,6 +75,19 @@ Having completed this mission, I left Stone at the end of 2025 to embrace a new 
   - A GitHub CLI Extension helping set a repositorie secret from a .env file.
 - [Action - CODEOWNERs SuperPower!](https://github.com/endersonmenezes/codeowners-superpowers)
   - A GitHub Action to grant superpower on CODEOWNERs File!
+
+#### Web Projects & Case Studies
+
+Explore os cases no [portfólio pessoal](https://enderson.dev/projetos/):
+
+- [Mio & Portel](https://mioportel.com.br/) — site institucional estático, SEO e política de privacidade.
+- [AnimeIngá](https://animeinga.com.br/) — site do evento em Astro com conteúdo editável por JSON.
+- [Maringa.br](https://acim.maringa.br/) — família de diretórios e publicações locais com dados versionados e automação.
+- [Sabores do Malte](https://saboresdomalte.com.br/) — site institucional com cardápios e taplist pública com fallback estático.
+- [RL Truck Autoparts](https://rltruckautoparts.com.br/) — catálogo de autopeças linha pesada com conteúdo pré-renderizado e cotação pelo WhatsApp.
+- [Ana Júlia Pinheiro](https://psianapinheiro.com.br/) — site profissional com abordagem ACT, atendimento online e agendamento pelo WhatsApp.
+- [Lucas Campigotto](https://lucascampigotto.com.br/) — parceria com Daniel Hey; hospedagem, segurança e manutenção por Enderson.
+- [Maringá Post](https://maringapost.com.br/) — implantação e manutenções de segurança por Enderson.
 
 #### Associations I have participated in
 
